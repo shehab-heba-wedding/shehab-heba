@@ -14,7 +14,7 @@ body{max-width:520px;margin:0 auto;font-family:var(--serif);color:var(--ink);bac
 .seal{position:absolute;left:50%;top:54%;width:26%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;border-radius:50%;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .seal::after{content:"";position:absolute;inset:-8%;border-radius:50%;border:2px solid #b8955a99;animation:ring 2s infinite}
 @keyframes ring{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.35);opacity:0}}
-.hint{position:absolute;left:0;right:0;bottom:calc(7% + env(safe-area-inset-bottom,0px));text-align:center;letter-spacing:.35em;font-size:12px;text-transform:uppercase;color:#8a7352;transition:opacity .4s}
+.hint{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;bottom:calc(7% + env(safe-area-inset-bottom,0px));padding:12px 26px;border-radius:40px;background:#fffaf0ee;border:1px solid #b8955a;box-shadow:0 4px 16px #0003;text-align:center;letter-spacing:.3em;font:500 15px var(--serif);letter-spacing:.3em;text-transform:uppercase;color:#3a2d22;transition:opacity .4s}
 .open .env{transform:translate(-50%,-50%) scale(2.4)}
 .open .hint,.open .seal{opacity:0}
 .gone{opacity:0;pointer-events:none}
