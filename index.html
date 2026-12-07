@@ -49,7 +49,7 @@ input[type=text],textarea{width:100%;margin-top:6px;background:#fffaf0d9;border:
 
 <section class="pg"><div class="sm">Together with their families</div><div class="names" style="font-size:54px">Shehab Taie<i>&amp;</i>Heba Aboud</div><div class="sm">invite you to celebrate</div><div class="kk">Katb Ketab</div></section>
 
-<section class="pg"><div class="sm">Save the date</div><div class="day">Friday</div><div class="num">25 · 12 · 2026</div><div class="line"></div><div class="cd" id="cd"></div><button class="btn" id="cal">Add to calendar</button></section>
+<section class="pg"><div class="sm">Save the date</div><div class="day">Friday</div><div class="num">25 · 12 · 2026</div><div class="day" style="font-size:26px">Starting at 6:00 PM</div><div class="line"></div><div class="cd" id="cd"></div><button class="btn" id="cal">Add to calendar</button></section>
 
 <section class="pg"><div class="sm">The Place</div><div class="sc" style="font-size:46px;margin-top:10px">Bright City</div><div class="kk" style="font-size:17px;margin-top:0">Compound</div><div class="line"></div><p>Villa 40<br>First Settlement<br>Mustafa Kamel Axis<br>Behind Mirage Mall</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=30.077047,31.454576" style="text-decoration:none">Open in Maps</a><div class="nt">Kindly note that children are not permitted at the event.</div></section>
 
@@ -64,7 +64,7 @@ var $=function(i){return document.getElementById(i)};
 $('seal').onclick=function(){$('intro').classList.add('open');setTimeout(function(){$('intro').classList.add('gone');document.querySelector('.pg').classList.add('in')},1300)};
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.5});
 document.querySelectorAll('.pg').forEach(function(p){io.observe(p)});
-var T=new Date('2026-12-25T00:00:00').getTime();
+var T=new Date('2026-12-25T18:00:00+02:00').getTime();
 function tick(){var s=Math.max(0,Math.floor((T-Date.now())/1000)),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],l=['DAYS','HOURS','MINS','SECS'];
 $('cd').innerHTML=v.map(function(x,i){return '<div><b>'+String(x).padStart(2,'0')+'</b><span>'+l[i]+'</span></div>'}).join('')}
 tick();setInterval(tick,1000);
@@ -75,5 +75,5 @@ var u='https://wa.me/201005398000?text='+encodeURIComponent(m);
 f.style.display='none';$('ty').style.display='block';
 $('ty').innerHTML='Thank you \u2661<div style="font:400 17px var(--serif);margin-top:14px;color:#6a5646">Please press send in WhatsApp to confirm your reply.<br><a href="'+u+'" target="_blank" rel="noopener" style="color:#5f6b45">Tap here if WhatsApp did not open</a></div>';
 window.open(u,'_blank')};
-$('cal').onclick=function(){var ics='BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nSUMMARY:Shehab Taie & Heba Aboud - Katb Ketab\nDTSTART;VALUE=DATE:20261225\nDTEND;VALUE=DATE:20261226\nLOCATION:Bright City Compound\, Villa 40\, First Settlement\nEND:VEVENT\nEND:VCALENDAR';window.open('data:text/calendar;charset=utf8,'+encodeURIComponent(ics))};
+$('cal').onclick=function(){var ics='BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nSUMMARY:Shehab Taie & Heba Aboud - Katb Ketab\nDTSTART:20261225T160000Z\nDTEND:20261225T190000Z\nLOCATION:Bright City Compound\, Villa 40\, First Settlement\nEND:VEVENT\nEND:VCALENDAR';window.open('data:text/calendar;charset=utf8,'+encodeURIComponent(ics))};
 </script></body></html>
